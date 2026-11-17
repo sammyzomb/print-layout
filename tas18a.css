@@ -1,0 +1,56 @@
+/* TAS18A 列印樣式表 · 中亞五國 天方夜譚 古絲綢之路 18 日 · #tas16a */
+/* tca-print v3 · 與 print-layout 其他檔共用 CMS 列印架構；行程特色區塊的 class 前綴為 tz__ */
+@media print {
+    @page{margin:12mm 14mm 14mm;size:A4}
+    html,body{overflow:visible!important;background:#fff!important;font-size:11pt;height:auto!important;transform:none!important;filter:none!important}
+    body>table,#header,#footer,#sidebar,#index-float-btn,#sidebar-share-btn,#travel-newsletter,#pnote,.breadcrumb,#print-select,.slider-wrap,.departure,.wrap>.top,#travelview .main>.head,.head,a.favorite,.toolsbar,#feature h4.h4,#feature>.h4,.feature>h4.h4,#special,#map,#flight,#remark,#information,.dvline,#travel-print>.top,#travel-print>.head,#travel-print>.description,#travel-print>.banner,#travel-print .section>.ti{display:none!important}
+    #travelview,#travelview .container,#travelview .main,#travelview .wrap,#feature,#feature .content,#travel-print,#travel-print .section,#travel-print .inner{padding:0!important;margin:0!important;max-width:none!important;width:100%!important;background:#fff!important;border:none!important;box-shadow:none!important;overflow:visible!important;transform:none!important;filter:none!important}
+    #travel-print .section .inner>.schedule:first-of-type::before{content:"DAILY ITINERARY · 每日行程";display:block!important;font-family:"Cinzel","Noto Serif TC",serif!important;font-size:8pt!important;letter-spacing:.22em!important;color:#3c5a78!important;margin:0 0 3mm!important;padding:0 0 1.5mm!important;border-bottom:2px solid #c2a56f!important;break-after:avoid!important}
+    #travel-print .schedule{display:flex!important;flex-wrap:wrap!important;align-items:baseline!important;gap:1.2mm 3.5mm!important;margin:0!important;padding:2mm 0 2.2mm!important;border-bottom:1px solid #d8e0ea!important;font-size:11pt!important;line-height:1.62!important;color:#1f2937!important;break-inside:auto!important;page-break-inside:auto!important;overflow:visible!important}
+    #travel-print .schedule .day{order:1!important;flex:0 0 auto!important;align-self:center!important;display:inline-block!important;margin:0!important;padding:1.4mm 4.5mm!important;border:none!important;border-radius:1.2mm!important;font-family:"Microsoft JhengHei",Arial,sans-serif!important;font-size:13pt!important;font-weight:700!important;letter-spacing:.04em!important;line-height:1.05!important;color:#fff!important;background:#3c5a78!important;white-space:nowrap!important;break-after:avoid!important;-webkit-print-color-adjust:exact!important;print-color-adjust:exact!important}
+    #travel-print .schedule .day,#travel-print .schedule .day span,#travel-print .schedule .day b,#travel-print .schedule .day strong{font-size:13pt!important;font-weight:700!important;color:#fff!important;font-family:"Microsoft JhengHei",Arial,sans-serif!important}
+    #travel-print .schedule .day-ti{order:2!important;flex:1 1 55%!important;min-width:45%!important;margin:0!important;padding:0!important;font-size:11.5pt!important;font-weight:700!important;line-height:1.28!important;color:#0f1725!important;break-after:avoid!important}
+    #travel-print .schedule .day-info{order:3!important;flex:1 1 100%!important;width:100%!important;margin:.5mm 0 0!important;padding:0!important;overflow:visible!important;height:auto!important;max-height:none!important;break-inside:auto!important;page-break-inside:auto!important;orphans:3;widows:3}
+    #travel-print .schedule .day-info p,#travel-print .schedule .day-info h3,#travel-print .schedule .day-info h4{margin:0 0 1.2mm!important;padding:0!important}
+    #travel-print .schedule .day-info,#travel-print .schedule .day-info p,#travel-print .schedule .day-info span,#travel-print .schedule .day-info strong,#travel-print .schedule .day-info b,#travel-print .schedule .day-info h3,#travel-print .schedule .day-info h4{font-size:11pt!important;line-height:1.62!important;color:#333!important;font-family:"Microsoft JhengHei",Arial,sans-serif!important}
+    #travel-print .schedule .day-info [style*="color"]{color:#333!important}
+    #travel-print .schedule .day-info [style*="font-size"]{font-size:11pt!important}
+    #travel-print .schedule .day-photos{order:4!important;flex:0 0 100%!important;width:100%!important;min-width:100%!important;max-width:100%!important;display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:2.5mm!important;margin:.8mm 0 0!important;padding:0!important;clear:both!important;float:none!important;break-inside:avoid!important;page-break-inside:avoid!important}
+    #travel-print .schedule .day-photos .item{display:block!important;float:none!important;width:auto!important;min-width:0!important;max-width:none!important;flex:none!important;margin:0!important;padding:0!important;break-inside:avoid!important}
+    #travel-print .schedule .day-photos .item a{display:block!important;width:100%!important;float:none!important}
+    #travel-print .schedule .day-photos .item:nth-child(n+5){display:none!important}
+    #travel-print .schedule .day-photos img{display:block!important;width:100%!important;max-width:100%!important;height:auto!important;min-height:0!important;max-height:38mm!important;aspect-ratio:auto!important;object-fit:cover!important;margin:0!important;-webkit-print-color-adjust:exact!important;print-color-adjust:exact!important}
+    #travel-print .schedule .day-photos .item-ti{display:block!important;width:100%!important;margin:.5mm 0 0!important;padding:0!important;font-size:7pt!important;line-height:1.25!important;color:#666!important;text-align:center!important;white-space:normal!important;word-break:normal!important;overflow-wrap:break-word!important}
+    #travel-print .schedule .ma-sch-meta{order:4!important;flex:1 1 100%!important;display:flex!important;flex-wrap:wrap!important;gap:1.5mm 5mm!important;align-items:baseline!important;margin-top:1.2mm!important;padding:1.5mm 2.5mm!important;background:#f4f6fa!important;border:1px solid #d8e0ea!important;border-top:2px solid #c2a56f!important;border-radius:1mm!important;break-inside:avoid!important;-webkit-print-color-adjust:exact!important;print-color-adjust:exact!important}
+    #travel-print .schedule .ma-sch-meta .day-food,#travel-print .schedule .ma-sch-meta .day-room{margin:0!important;padding:0!important;border:none!important;background:transparent!important;flex:1 1 auto!important;min-width:0!important}
+    #travel-print .schedule .day-food{order:4!important;display:block!important;margin-top:1.2mm!important;padding:1.5mm 2.5mm!important;background:#f4f6fa!important;border:1px solid #d8e0ea!important;border-top:2px solid #c2a56f!important;border-radius:1mm!important;font-size:9.5pt!important;line-height:1.45!important;color:#444!important;break-inside:avoid!important;white-space:normal!important;-webkit-print-color-adjust:exact!important;print-color-adjust:exact!important}
+    #travel-print .schedule .day-food br{display:inline!important;height:0!important;line-height:0!important;font-size:0!important}
+    #travel-print .schedule .day-food br::after{content:" | "!important;font-size:9.5pt!important;line-height:1.45!important;color:#3c5a78!important;font-weight:400!important}
+    #travel-print .schedule .day-food br:last-of-type{display:none!important}
+    #travel-print .schedule .day-room{order:5!important;margin-top:1.2mm!important;padding:1.5mm 2.5mm 1.5mm 2mm!important;background:#f4f6fa!important;border:1px solid #d8e0ea!important;border-left:2px solid #c2a56f!important;border-radius:1mm!important;font-size:9.5pt!important;line-height:1.45!important;color:#444!important;break-inside:avoid!important;-webkit-print-color-adjust:exact!important;print-color-adjust:exact!important}
+    #travel-print .schedule:has(.day-photos) .day-food,#travel-print .schedule:has(.day-photos) .ma-sch-meta{order:5!important}
+    #travel-print .schedule:has(.day-photos) .day-room{order:6!important}
+    #travel-print .schedule:has(.ma-sch-meta) .day-food,#travel-print .schedule:has(.ma-sch-meta) .day-room{order:unset!important;margin:0!important;padding:0!important;border:none!important;background:transparent!important}
+    /* 行程特色 */
+    .tas16a{margin:0!important;width:100%!important;font-size:10pt!important}
+    #tas16a,#tas16a *{color:#111!important;background:none!important;text-shadow:none!important;animation:none!important;transition:none!important}
+    .tz__nav,.tz__quick,.tz__lightbox,.tz__trailer,.tz__plate-band,.tz__plate-frame,.tz__plate-orn,.tz__band,.tz__video,.tz__points,.tz__full,.tz__cross,.tz__epilogue-fig,.tz__epilogue>.tz__inner,iframe{display:none!important}.tz__highlights{break-before:page}
+    .tz__rv{opacity:1!important;transform:none!important}
+    .tz__pc{display:block!important;text-align:center;line-height:2;break-after:page;padding-top:30mm}
+    .tz__pc img{width:50mm;margin:0 auto 8mm}.tz__pc b{display:block;font-size:22pt}
+    .tz__hero{height:auto!important}.tz__hero-stage{position:static!important;height:auto!important;overflow:visible!important}
+    .tz__hero-layer{display:none!important}.tz__hero-layer:first-child{display:block!important;position:static!important;opacity:1!important;width:100%!important;height:50mm!important;object-fit:cover}
+    .tz__hero-scrim{display:none!important}.tz__hero-copy{position:static!important;width:auto!important;padding:4mm 0!important;margin:0!important}
+    .tz__hero-title{font-size:22pt!important}
+    .tz__section{padding:6mm 0!important}.tz__chapter{padding:0!important}.tz__gallery-head{break-after:avoid}.tz__gallery{break-inside:avoid}
+    .tz__h2{font-size:17pt!important;margin:0 0 3mm!important}.tz__plate{margin:0!important;padding:0!important}
+    .tz__plate-name{font-size:20pt!important;margin:0!important}
+    .tz__chapter{break-before:page}.tz__chapter-head{margin-bottom:3mm!important}
+    .tz__split{display:grid!important;grid-template-columns:1.2fr 1fr!important;gap:6mm!important;margin:0 0 5mm!important}
+    .tz__lead{position:static!important}.tz__photo--lead .tz__photo-img{aspect-ratio:3/2!important;height:auto!important}
+    .tz__gallery{display:grid!important;grid-template-columns:repeat(3,1fr)!important;gap:3mm!important}
+    .tz__gallery>.tz__photo{grid-column:auto!important;grid-row:auto!important;display:block!important}
+    .tz__gallery .tz__photo-img{aspect-ratio:16/9!important;height:auto!important;min-height:0!important}
+    .tz__cards{grid-template-columns:repeat(3,1fr)!important;gap:3mm!important}.tz__card{grid-column:auto!important}.tz__card-img{aspect-ratio:auto!important;height:26mm!important}
+    figure,.tz__card{break-inside:avoid}
+}
