@@ -65,4 +65,11 @@
 
     /* 封底：公司資訊 */
     #ice-rkf .ice-foot{break-inside:avoid;border-top:1px solid #16191c;margin-top:8mm}
+
+    /* 官網自己的區塊（行程地圖、參考航班、每日行程、備註、須知）接在行程特色後面：左右留邊、各自從新的一頁開始、標題顯示 */
+    #travel-print .section~.section{break-before:page;padding:0 14mm!important;width:auto!important;box-sizing:border-box}
+    #travel-print .section~.section>.ti{display:block!important;margin:0 0 5mm!important;padding:0 0 2mm!important;border-bottom:1px solid #16191c!important;font:700 15pt "Noto Serif TC",serif;letter-spacing:.06em}
+    #travel-print .section~.section>.inner{font-size:10.5pt;line-height:1.7}
+    #travel-print .section~.section img{max-width:100%!important;height:auto!important}
+    #travel-print .section~.section .schedule{break-inside:auto;margin-bottom:5mm!important}
 }
