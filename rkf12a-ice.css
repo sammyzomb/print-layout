@@ -1,0 +1,63 @@
+/* RKF12A 冰島 行程特色（新版 #ice-rkf）列印樣式：A4 雜誌式。放在 GitHub：sammyzomb/print-layout → rkf12a-ice.css */
+@media print {
+    @page{size:A4;margin:14mm 0 16mm;@bottom-right{content:counter(page);font:500 9pt "Noto Sans TC",sans-serif;color:#5c6166;padding-right:14mm}@bottom-left{content:"航向世界旅遊　冰島 12 日";font:500 8pt "Noto Sans TC",sans-serif;letter-spacing:.2em;color:#5c6166;padding-left:14mm}}
+    @page cover{margin:0;@bottom-right{content:none}@bottom-left{content:none}}
+    html,body{overflow:visible!important;background:#fff!important;font-size:12pt;height:auto!important;transform:none!important;filter:none!important}
+    body>table,#header,#footer,#sidebar,#index-float-btn,#sidebar-share-btn,#travel-newsletter,#pnote,.breadcrumb,#print-select,.slider-wrap,.departure,.wrap>.top,#travelview .main>.head,.head,a.favorite,.toolsbar,#feature h4.h4,#feature>.h4,.feature>h4.h4,#special,#map,#flight,#schedule,#remark,#information,.dvline,#travel-print>.top,#travel-print>.head,#travel-print>.description,#travel-print>.banner,#travel-print .section>.ti{display:none!important}
+    #travelview,#travelview .container,#travelview .main,#travelview .wrap,#feature,#feature .content,#travel-print,#travel-print .section,#travel-print .inner{padding:0!important;margin:0!important;max-width:none!important;width:100%!important;background:#fff!important;border:none!important;box-shadow:none!important;overflow:visible!important;transform:none!important;filter:none!important}
+    html{background:#f3f1ec!important;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+    body{background:transparent!important}
+    #ice-rkf,#ice-rkf *{print-color-adjust:exact;-webkit-print-color-adjust:exact}
+    #ice-rkf{width:100%!important;margin:0!important;background:transparent!important;color:#16191c!important;font-size:10.5pt;line-height:1.65;overflow:visible!important}
+    #ice-rkf *{animation:none!important;transition:none!important}
+    #ice-rkf .ice-nav,#ice-rkf .ice-yt,#ice-rkf .ice-yt+.ice-cap,#ice-rkf iframe,#ice-rkf .ice-map__me,#ice-rkf .ice-hero__credit,#ice-rkf .ice-open__credit,#ice-rkf .ice-route:not(#ice-route){display:none!important}
+    #ice-rkf .ice-rv{opacity:1!important;transform:none!important}
+    #ice-rkf .ice-full{width:100%!important;margin-left:0!important}
+    #ice-rkf .ice-in{max-width:none!important;padding:0 14mm!important}
+    #ice-rkf h2,#ice-rkf h3,#ice-rkf h4,#ice-rkf .ice-kicker{break-after:avoid}
+    #ice-rkf figure,#ice-rkf .ice-stop,#ice-rkf .ice-box,#ice-rkf .ice-map__leg,#ice-rkf li{break-inside:avoid}
+    #ice-rkf img{max-width:100%!important}
+
+    /* 封面：滿版一頁，下方深色帶放公司資訊 */
+    #ice-rkf .ice-hero{page:cover;height:262mm!important;min-height:0!important}
+    #ice-rkf .ice-hero .ice-shade::after{background:linear-gradient(180deg,rgba(10,12,14,0) 40%,rgba(10,12,14,.85) 100%)!important}
+    #ice-rkf .ice-hero__body{max-width:none!important;padding:0 16mm 18mm!important}
+    #ice-rkf .ice-hero__t{font-size:64pt!important}
+    #ice-rkf .ice-hero__sub{font-size:13pt!important}
+    #ice-rkf .ice-co{page:cover;display:flex!important;align-items:center;justify-content:center;height:35mm;margin:0!important;background:#16191c;color:#f3f1ec;font-size:11pt;font-weight:500;letter-spacing:.12em;break-after:page}
+
+    /* 內頁 */
+    #ice-rkf .ice-intro,#ice-rkf .ice-toc,#ice-rkf .ice-ch,#ice-rkf .ice-ch--dark,#ice-rkf .ice-ch--stone,#ice-rkf .ice-route,#ice-rkf .ice-foot,#ice-rkf .ice-credit{background:transparent!important;color:#16191c!important;padding-top:7mm!important;padding-bottom:5mm!important}
+    #ice-rkf .ice-ch--dark *,#ice-rkf .ice-foot *{color:#3d4145!important}
+    #ice-rkf .ice-ch--dark h3,#ice-rkf .ice-ch--dark h4,#ice-rkf .ice-ch--dark b,#ice-rkf .ice-ch--dark .ice-fear__t{color:#16191c!important}
+    #ice-rkf .ice-ch--dark .ice-kicker,#ice-rkf .ice-ch--dark em,#ice-rkf .ice-ch--dark .ice-fear li span{color:#b4441c!important}
+    #ice-rkf .ice-fear li{border-color:#d6d1c7!important;padding:2.5mm 0!important}
+    #ice-rkf .ice-fear{break-inside:avoid;margin-top:6mm!important}
+    #ice-rkf .ice-box{background:#fff!important;border:1px solid #d6d1c7!important;padding:5mm!important}
+    #ice-rkf .ice-toc a{color:inherit!important;text-decoration:none!important}
+
+    /* 每章從新的一頁開始，上面是滿版大圖 */
+    #ice-rkf>section{break-before:page}
+    #ice-rkf #ice-intro{break-before:auto}
+    #ice-rkf .ice-open{height:118mm!important;min-height:0!important;break-inside:avoid;break-after:avoid}
+    #ice-rkf .ice-open__body{max-width:none!important;padding:0 14mm 10mm!important}
+    #ice-rkf .ice-open__n{font-size:54pt!important}
+    #ice-rkf .ice-open__t{font-size:26pt!important}
+    #ice-rkf .ice-stops,#ice-rkf .ice-grid3{grid-template-columns:repeat(3,1fr)!important;gap:5mm!important}
+
+    /* 路線圖：獨立一頁 */
+    #ice-rkf .ice-map{display:block!important}
+    #ice-rkf .ice-map__box{position:static!important;height:auto!important;margin:0 0 6mm!important;box-shadow:none!important;background:#e2e7e7!important}
+    #ice-rkf .ice-map__cam{position:static!important;width:100%!important;height:auto!important;transform:none!important;--z:1.6!important}
+    #ice-rkf .ice-map__ln{stroke-dashoffset:0!important;stroke-width:1.6px!important}
+    #ice-rkf .ice-map__st circle{fill:#b4441c!important;stroke:#fff!important}
+    #ice-rkf .ice-map__st text{opacity:1!important}
+    #ice-rkf .ice-map__legs{display:grid;grid-template-columns:repeat(3,1fr);gap:0 7mm}
+    #ice-rkf .ice-map__leg{min-height:0!important;opacity:1!important;padding:4mm 0!important}
+    #ice-rkf .ice-map__no{font-size:18pt!important}
+    #ice-rkf .ice-map__leg h4 a{color:inherit!important;text-decoration:none!important}
+    #ice-rkf .ice-map__ph{display:none!important}
+
+    /* 封底：公司資訊 */
+    #ice-rkf .ice-foot{break-inside:avoid;border-top:1px solid #16191c;margin-top:8mm}
+}
