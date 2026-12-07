@@ -1,15 +1,22 @@
 /* RKF12A 冰島 行程特色（新版 #ice-rkf）列印樣式：A4 雜誌式。放在 GitHub：sammyzomb/print-layout → rkf12a-ice.css */
 @media print {
     @page{size:A4;margin:14mm 0 16mm;@bottom-right{content:counter(page);font:500 9pt "Noto Sans TC",sans-serif;color:#5c6166;padding-right:14mm}@bottom-left{content:"航向世界旅遊　冰島 12 日";font:500 8pt "Noto Sans TC",sans-serif;letter-spacing:.2em;color:#5c6166;padding-left:14mm}}
-    @page cover{margin:0;@bottom-right{content:none}@bottom-left{content:none}}
-    html,body{overflow:visible!important;background:#fff!important;font-size:12pt;height:auto!important;transform:none!important;filter:none!important}
-    body>table,#header,#footer,#sidebar,#index-float-btn,#sidebar-share-btn,#travel-newsletter,#pnote,.breadcrumb,#print-select,.slider-wrap,.departure,.wrap>.top,#travelview .main>.head,.head,a.favorite,.toolsbar,#feature h4.h4,#feature>.h4,.feature>h4.h4,#special,#map,#flight,#schedule,#remark,#information,.dvline,#travel-print>.top,#travel-print>.head,#travel-print>.description,#travel-print>.banner,#travel-print .section>.ti{display:none!important}
-    #travelview,#travelview .container,#travelview .main,#travelview .wrap,#feature,#feature .content,#travel-print,#travel-print .section,#travel-print .inner{padding:0!important;margin:0!important;max-width:none!important;width:100%!important;background:#fff!important;border:none!important;box-shadow:none!important;overflow:visible!important;transform:none!important;filter:none!important}
+    @page:first{margin:0;@bottom-right{content:none}@bottom-left{content:none}}
+    html,body{overflow:visible!important;background:transparent!important;font-size:12pt;height:auto!important;transform:none!important;filter:none!important}
+    body>table,#header,#footer,#sidebar,#index-float-btn,#sidebar-share-btn,#travel-newsletter,#pnote,.breadcrumb,#print-select,.slider-wrap,.departure,.wrap>.top,#travelview .main>.head,.head,a.favorite,.toolsbar,#feature h4.h4,#feature>.h4,.feature>h4.h4,#special,#highlights,#package-notice,#map,#flight,#schedule,#remark,#information,.dvline,#travel-print>.top,#travel-print>.head,#travel-print>.description,#travel-print>.banner,#travel-print .section>.ti{display:none!important}
+    #travelview,#travelview .container,#travelview .main,#travelview .wrap,#feature,#feature .content,#travel-print,#travel-print .section,#travel-print .inner{padding:0!important;margin:0!important;max-width:none!important;width:100%!important;background:transparent!important;border:none!important;box-shadow:none!important;overflow:visible!important;transform:none!important;filter:none!important}
     html{background:#f3f1ec!important;print-color-adjust:exact;-webkit-print-color-adjust:exact}
-    body{background:transparent!important}
     #ice-rkf,#ice-rkf *{print-color-adjust:exact;-webkit-print-color-adjust:exact}
     #ice-rkf{width:100%!important;margin:0!important;background:transparent!important;color:#16191c!important;font-size:10.5pt;line-height:1.65;overflow:visible!important}
-    #ice-rkf *{animation:none!important;transition:none!important}
+    #ice-rkf *{animation:none!important;transition:none!important;color:inherit!important}
+    #ice-rkf a[href]::after,#ice-rkf a[href]:after{content:none!important}
+    #ice-rkf a{text-decoration:none!important}
+    #ice-rkf .ice-kicker,#ice-rkf .ice-points b,#ice-rkf .ice-toc__n,#ice-rkf .ice-map__no,#ice-rkf .ice-fear li span,#ice-rkf em,#ice-rkf .ice-tag{color:#b4441c!important}
+    #ice-rkf .ice-cap,#ice-rkf .ice-note,#ice-rkf .ice-en,#ice-rkf .ice-map__pl,#ice-rkf .ice-toc__d,#ice-rkf small,#ice-rkf .ice-credit{color:#5c6166!important}
+    #ice-rkf .ice-hero,#ice-rkf .ice-open{color:#f3f1ec!important}
+    #ice-rkf .ice-hero__issue,#ice-rkf .ice-open .ice-open__n{color:#e39a6f!important}
+    #ice-rkf .ice-hero__body,#ice-rkf .ice-open__body{text-shadow:0 1px 10px rgba(10,12,14,.7)!important}
+    #ice-rkf .ice-shade::after{background:linear-gradient(180deg,rgba(10,12,14,0) 35%,rgba(10,12,14,.8) 100%)!important}
     #ice-rkf .ice-nav,#ice-rkf .ice-yt,#ice-rkf .ice-yt+.ice-cap,#ice-rkf iframe,#ice-rkf .ice-map__me,#ice-rkf .ice-hero__credit,#ice-rkf .ice-open__credit,#ice-rkf .ice-route:not(#ice-route){display:none!important}
     #ice-rkf .ice-rv{opacity:1!important;transform:none!important}
     #ice-rkf .ice-full{width:100%!important;margin-left:0!important}
@@ -19,18 +26,16 @@
     #ice-rkf img{max-width:100%!important}
 
     /* 封面：滿版一頁，下方深色帶放公司資訊 */
-    #ice-rkf .ice-hero{page:cover;height:262mm!important;min-height:0!important}
-    #ice-rkf .ice-hero .ice-shade::after{background:linear-gradient(180deg,rgba(10,12,14,0) 40%,rgba(10,12,14,.85) 100%)!important}
+    #ice-rkf .ice-hero{height:261mm!important;min-height:0!important;break-before:avoid}
     #ice-rkf .ice-hero__body{max-width:none!important;padding:0 16mm 18mm!important}
     #ice-rkf .ice-hero__t{font-size:64pt!important}
     #ice-rkf .ice-hero__sub{font-size:13pt!important}
-    #ice-rkf .ice-co{page:cover;display:flex!important;align-items:center;justify-content:center;height:35mm;margin:0!important;background:#16191c;color:#f3f1ec;font-size:11pt;font-weight:500;letter-spacing:.12em;break-after:page}
+    #ice-rkf .ice-co{display:flex!important;align-items:center;justify-content:center;height:35mm;margin:0!important;background:#16191c!important;color:#f3f1ec!important;font-size:11pt;font-weight:500;letter-spacing:.12em;break-after:page}
 
     /* 內頁 */
     #ice-rkf .ice-intro,#ice-rkf .ice-toc,#ice-rkf .ice-ch,#ice-rkf .ice-ch--dark,#ice-rkf .ice-ch--stone,#ice-rkf .ice-route,#ice-rkf .ice-foot,#ice-rkf .ice-credit{background:transparent!important;color:#16191c!important;padding-top:7mm!important;padding-bottom:5mm!important}
-    #ice-rkf .ice-ch--dark *,#ice-rkf .ice-foot *{color:#3d4145!important}
+    #ice-rkf .ice-ch--dark p,#ice-rkf .ice-ch--dark li,#ice-rkf .ice-foot p{color:#3d4145!important}
     #ice-rkf .ice-ch--dark h3,#ice-rkf .ice-ch--dark h4,#ice-rkf .ice-ch--dark b,#ice-rkf .ice-ch--dark .ice-fear__t{color:#16191c!important}
-    #ice-rkf .ice-ch--dark .ice-kicker,#ice-rkf .ice-ch--dark em,#ice-rkf .ice-ch--dark .ice-fear li span{color:#b4441c!important}
     #ice-rkf .ice-fear li{border-color:#d6d1c7!important;padding:2.5mm 0!important}
     #ice-rkf .ice-fear{break-inside:avoid;margin-top:6mm!important}
     #ice-rkf .ice-box{background:#fff!important;border:1px solid #d6d1c7!important;padding:5mm!important}
