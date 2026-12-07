@@ -32,5 +32,6 @@ if(a!==act||rs){act=a;go(view(a))}};
 var q=0;function onS(){if(!q){q=1;requestAnimationFrame(function(){q=0;tick()})}}
 addEventListener("scroll",onS,{passive:true});addEventListener("resize",function(){vs.forEach(function(o){if(o.f)fit(o)});tick(1)});addEventListener("load",tick);tick();
 function yt(b,a){var f=b.querySelector("iframe"),id=b.getAttribute("data-yt");if(f){if(a)return;b.removeChild(f)}f=document.createElement("iframe");f.src="https://www.youtube.com/embed/"+id+"?autoplay=1&rel=0&modestbranding=1&playsinline=1&loop=1&playlist="+id+(a?"&mute=1":"");f.title=b.getAttribute("aria-label");f.setAttribute("allow","autoplay; encrypted-media; picture-in-picture; fullscreen");f.setAttribute("allowfullscreen","");b.appendChild(f)}
+addEventListener("load",function(){setTimeout(function(){[].forEach.call(R.querySelectorAll('img[loading="lazy"]'),function(i){i.loading="eager"})},3000)});
 R.addEventListener("click",function(e){var b=e.target.closest(".ice-yt");if(b&&!(b.querySelector("iframe")&&!b.hasAttribute("data-auto")))yt(b)});
 })();
